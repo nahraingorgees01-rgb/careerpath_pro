@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerPath Pro</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body style="font-family: 'Inter', sans-serif; background-color: #f8f9fa; margin: 0;">
+
+    <nav style="background: #1a202c; color: white; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center;">
+        <div style="font-weight: bold; font-size: 1.2rem;">🚀 CareerPath Pro</div>
+        <div>
+            <a href="/" style="color: white; margin-left: 15px; text-decoration: none;">Home</a>
+            <a href="/applications" style="color: white; margin-left: 15px; text-decoration: none;">Applications</a>
+            <a href="/interviews" style="color: white; margin-left: 15px; text-decoration: none;">Interviews</a>
+        </div>
+    </nav>
+
+    <div style="max-width: 1000px; margin: 30px auto; background: white; padding: 30px; border-radius: 12px; shadow: 0 4px 6px rgba(0,0,0,0.1);">
+        {% block content %}{% endblock %}
+    </div>
+
+    <footer style="text-align: center; padding: 20px; color: #718096; font-size: 0.9rem;">
+        &copy; 2025 Nahrain Gorgees | CSU Stanislaus CIS Senior (May 2026)
+    </footer>
+
+</body>
+</html>
